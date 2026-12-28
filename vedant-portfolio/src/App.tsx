@@ -285,7 +285,7 @@ const Home = () => (
         say when the documents don't cover it.
       </p>
       <p className="tags">
-        Python · RAG · LangChain · ChromaDB · Flask · React ·{" "}
+        Python · RAG · LangChain · ChromaDB · React ·{" "}
         <a
           href="https://github.com/vedddev/Industary_brain"
           target="_blank"
@@ -313,7 +313,7 @@ const Home = () => (
         also flags deadlines at risk and answers questions about your workload.
       </p>
       <p className="tags">
-        Python · Flask · React · SQLite · Groq ·{" "}
+        Python · React · SQLite · Groq ·{" "}
         <a
           href="https://github.com/vedddev/Last-Minute-Saver"
           target="_blank"
