@@ -369,7 +369,7 @@ const Home = () => (
       <br />
       <strong>Data:</strong> EDA, Feature Engineering, Scikit-Learn
       <br />
-      <strong>Deployment:</strong> Flask
+      <strong>Deployment:</strong> FastAPI, Flask
       <br />
       <strong>Currently learning:</strong> Generative AI, LLMs, RAG architecture,
       prompt engineering
