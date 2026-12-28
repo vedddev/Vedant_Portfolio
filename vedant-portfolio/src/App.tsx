@@ -249,54 +249,17 @@ const Home = () => (
     <h2>Projects</h2>
 
     <div className="entry">
-      <h3>Clear Path</h3>
+      <h3>TalkBuddy</h3>
       <p>
-        A real-time computer vision system that monitors traffic flow: it counts
-        vehicles, estimates congestion, and dynamically calculates signal
-        durations using custom YOLO models and OpenCV pipelines. The interesting
-        part wasn't detection; it was turning noisy per-frame counts into a
-        stable queue estimate worth acting on.
+        A browser-first speech translator covering ten languages, including
+        Hindi and Marathi. It transcribes and translates speech phrase by phrase
+        over WebSockets, from your microphone or a meeting tab you choose to
+        share, and can summarize the conversation or answer questions about it.
       </p>
       <p className="tags">
-        Python · YOLO · OpenCV · Flask ·{" "}
-        <a href="https://github.com/vedddev/Clear_Path" target="_blank" rel="noreferrer">
-          source
-        </a>
-      </p>
-    </div>
-
-    <div className="entry">
-      <h3>Fake News Detection</h3>
-      <p>
-        An end-to-end NLP pipeline that cleans, tokenizes, and classifies news
-        articles to flag likely misinformation, returning a probability rather
-        than a verdict. Most of the work went into the text preprocessing and
-        feature choices; the classifier was the easy half.
-      </p>
-      <p className="tags">
-        Python · NLP · Scikit-Learn · EDA ·{" "}
+        FastAPI · React · PostgreSQL · WebSockets · Groq ·{" "}
         <a
-          href="https://github.com/vedddev/Fake_News_Detection"
-          target="_blank"
-          rel="noreferrer"
-        >
-          source
-        </a>
-      </p>
-    </div>
-
-    <div className="entry">
-      <h3>Irrigation Need Prediction</h3>
-      <p>
-        A predictive model that uses soil moisture, temperature, humidity, and
-        weather forecasts to estimate how much water a crop actually needs. Built
-        around careful feature engineering; the domain signal mattered far more
-        than the choice of algorithm.
-      </p>
-      <p className="tags">
-        Python · Machine Learning · Feature Engineering ·{" "}
-        <a
-          href="https://github.com/vedddev/Irrigation_Need"
+          href="https://github.com/vedddev/Tallkbuddy"
           target="_blank"
           rel="noreferrer"
         >
@@ -304,7 +267,63 @@ const Home = () => (
         </a>{" "}
         ·{" "}
         <a
-          href="https://irrigation-need.vercel.app/"
+          href="https://tallkbuddy.vercel.app/"
+          target="_blank"
+          rel="noreferrer"
+        >
+          live demo
+        </a>
+      </p>
+    </div>
+
+    <div className="entry">
+      <h3>Industry Brain</h3>
+      <p>
+        A retrieval-augmented assistant for industrial documents. Upload PDFs and
+        ask questions in plain language: it splits and embeds the text, retrieves
+        the most relevant passages, and is prompted to answer only from those, or
+        say when the documents don't cover it.
+      </p>
+      <p className="tags">
+        Python · RAG · LangChain · ChromaDB · Flask · React ·{" "}
+        <a
+          href="https://github.com/vedddev/Industary_brain"
+          target="_blank"
+          rel="noreferrer"
+        >
+          source
+        </a>{" "}
+        ·{" "}
+        <a
+          href="https://industary-brain.vercel.app/"
+          target="_blank"
+          rel="noreferrer"
+        >
+          live demo
+        </a>
+      </p>
+    </div>
+
+    <div className="entry">
+      <h3>Last Minute Saver</h3>
+      <p>
+        An AI productivity assistant that turns a sentence like "finish the
+        assignment tomorrow and prepare for the interview" into structured tasks,
+        then schedules them by priority and deadline into the hours you have. It
+        also flags deadlines at risk and answers questions about your workload.
+      </p>
+      <p className="tags">
+        Python · Flask · React · SQLite · Groq ·{" "}
+        <a
+          href="https://github.com/vedddev/Last-Minute-Saver"
+          target="_blank"
+          rel="noreferrer"
+        >
+          source
+        </a>{" "}
+        ·{" "}
+        <a
+          href="https://last-minute-saver-gamma.vercel.app/"
           target="_blank"
           rel="noreferrer"
         >
