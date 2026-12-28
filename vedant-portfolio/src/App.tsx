@@ -436,6 +436,44 @@ const Writing = () => (
     <h1>Writing</h1>
     <p className="sub">Notes on what I'm building and what I got wrong.</p>
 
+    <h2>Research</h2>
+
+    <div className="entry">
+      <h3>ReASearch-ML: letting an LLM agent tune an ML workflow</h3>
+      <p className="meta">Paper implementation</p>
+      <p>
+        My independent implementation inspired by{" "}
+        <a href="https://arxiv.org/abs/2608.06714" target="_blank" rel="noreferrer">
+          The Optimizer Is the Agent
+        </a>{" "}
+        (Li et al., 2026). An LLM agent proposes one configuration change at a
+        time; Python validates it, runs the experiment, and keeps it only if F1
+        improves, otherwise it restores the previous version. Every result
+        becomes a lesson the agent reads before its next proposal.
+      </p>
+      <p>
+        On IMDB sentiment classification, F1 went from 0.903 at baseline to 0.916
+        across the recorded experiments. It covers one ML workflow and isn't a
+        full reproduction of the paper.
+      </p>
+      <p className="tags">
+        Python · LLM Agents · Groq · Scikit-Learn ·{" "}
+        <a
+          href="https://github.com/vedddev/Research_Papers"
+          target="_blank"
+          rel="noreferrer"
+        >
+          source
+        </a>{" "}
+        ·{" "}
+        <a href="https://arxiv.org/abs/2608.06714" target="_blank" rel="noreferrer">
+          paper
+        </a>
+      </p>
+    </div>
+
+    <h2>Drafts</h2>
+
     <p>
       I'm starting to write up the things I learn while building. Nothing
       published yet. These are the pieces currently in draft:
