@@ -153,7 +153,7 @@ const LINKS = {
   twitter: "https://x.com/Vedant_ios",
   github: "https://github.com/vedddev",
   kaggle: "https://www.kaggle.com/",
-  resume: "/Vedant_Resume.pdf",
+  resume: "/Vedant_Resume.pdf?v=1.6",
 };
 
 type Route = "home" | "writing" | "about";
