@@ -472,44 +472,8 @@ const Writing = () => (
       </p>
     </div>
 
-    <h2>Drafts</h2>
-
-    <p>
-      I'm starting to write up the things I learn while building. Nothing
-      published yet. These are the pieces currently in draft:
-    </p>
-
-    <div className="entry">
-      <h3>Counting cars is easy. Counting a queue is not.</h3>
-      <p className="meta">Draft</p>
-      <p>
-        What broke when I moved vehicle detection from clean test footage to a
-        live traffic feed, and why per-frame counts are the wrong unit for
-        deciding a signal duration.
-      </p>
-    </div>
-
-    <div className="entry">
-      <h3>The preprocessing did most of the work</h3>
-      <p className="meta">Draft</p>
-      <p>
-        Notes from the fake news classifier: how much accuracy came from text
-        cleaning and feature choices versus the model, and what that says about
-        where to spend time on an NLP problem.
-      </p>
-    </div>
-
-    <div className="entry">
-      <h3>Reading the RAG stack from the bottom up</h3>
-      <p className="meta">Draft</p>
-      <p>
-        Embeddings, vector stores, chunking, retrieval quality, working through
-        each layer by building a small system instead of reading about a big one.
-      </p>
-    </div>
-
     <p className="muted">
-      Until these land, my projects are on{" "}
+      More of my projects are on{" "}
       <a href={LINKS.github} target="_blank" rel="noreferrer">
         GitHub
       </a>{" "}
